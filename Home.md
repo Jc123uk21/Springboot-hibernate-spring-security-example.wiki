@@ -14,6 +14,9 @@ Admin registration page
 ![admin-registration-page](https://user-images.githubusercontent.com/92167481/182492054-97069445-4052-4dc7-9012-2eaa31a6001a.JPG)
 Delete Admin user page
 ![delete-Admin-Page](https://user-images.githubusercontent.com/92167481/182492171-b5422d81-7e52-48a5-93a7-5e89bb402004.JPG)
+User Home Page
+![userhome new](https://user-images.githubusercontent.com/92167481/184237006-85128980-7134-4e5a-ac5a-ae3fe292ef6a.JPG)
+
 The following is still To be updated
 ![AccountHolderDetailsPage](https://user-images.githubusercontent.com/92167481/172605172-d8cf2847-791c-41b1-9740-2e9f29246ccb.PNG)
 ![AddHotelPage](https://user-images.githubusercontent.com/92167481/172605222-021a8d4f-53de-46fe-9d55-ac6221062903.PNG)
