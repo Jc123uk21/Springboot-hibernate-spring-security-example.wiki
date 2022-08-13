@@ -16,11 +16,12 @@ Delete Admin user page
 ![delete-Admin-Page](https://user-images.githubusercontent.com/92167481/182492171-b5422d81-7e52-48a5-93a7-5e89bb402004.JPG)
 User Home Page
 ![userhome new](https://user-images.githubusercontent.com/92167481/184237006-85128980-7134-4e5a-ac5a-ae3fe292ef6a.JPG)
-
-The following is still To be updated
-![AccountHolderDetailsPage](https://user-images.githubusercontent.com/92167481/172605172-d8cf2847-791c-41b1-9740-2e9f29246ccb.PNG)
+User Details Page
+![userDetailsPage](https://user-images.githubusercontent.com/92167481/184509179-4f9ee6d8-8baa-488c-9407-1e17cb27ee5f.JPG)
+My Bookings Page(table will grow with each booking!)
+![MyBookingsPage](https://user-images.githubusercontent.com/92167481/184509214-ab8b7e8e-6771-4c21-8780-2441c7526dbf.JPG)
+The following Pages will be updated soon!
 ![AddHotelPage](https://user-images.githubusercontent.com/92167481/172605222-021a8d4f-53de-46fe-9d55-ac6221062903.PNG)
 ![deleteHotelPage](https://user-images.githubusercontent.com/92167481/172605245-e56004f0-2675-487d-a786-6f638a7f589a.PNG)
-![myBookingsPage](https://user-images.githubusercontent.com/92167481/172605294-84fa3b38-43c9-4ead-9e55-c72e243c9e57.PNG)
 ![updateAdminPage](https://user-images.githubusercontent.com/92167481/172605381-107e429c-a22f-4752-93e4-910c98f00059.PNG)
 
