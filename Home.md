@@ -20,8 +20,5 @@ User Details Page
 ![userDetailsPage](https://user-images.githubusercontent.com/92167481/184509179-4f9ee6d8-8baa-488c-9407-1e17cb27ee5f.JPG)
 My Bookings Page(table will grow with each booking!)
 ![MyBookingsPage](https://user-images.githubusercontent.com/92167481/184509214-ab8b7e8e-6771-4c21-8780-2441c7526dbf.JPG)
-The following Pages will be updated soon!
-![AddHotelPage](https://user-images.githubusercontent.com/92167481/172605222-021a8d4f-53de-46fe-9d55-ac6221062903.PNG)
-![deleteHotelPage](https://user-images.githubusercontent.com/92167481/172605245-e56004f0-2675-487d-a786-6f638a7f589a.PNG)
-![updateAdminPage](https://user-images.githubusercontent.com/92167481/172605381-107e429c-a22f-4752-93e4-910c98f00059.PNG)
+
 
